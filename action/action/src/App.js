@@ -187,7 +187,7 @@ function Home() {
 
 export default function App() {
   return (
-<BrowserRouter>
+<BrowserRouter basename="/ecosphere">
   <Routes>
     <Route path="/" element={<Home />} />
     <Route path="/weather" element={<Weather />} />
