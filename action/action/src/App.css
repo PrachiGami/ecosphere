@@ -63,6 +63,8 @@ body{
 
     text-decoration:none;
 
+     border-bottom: 3px solid transparent;
+
 }
 
 /* Hover */
@@ -108,9 +110,9 @@ body{
 
 
 .nav-link.active::after{
-
+  color: darkgreen !important;
+  border-bottom: 3px solid #8BC34A;
     width:100%;
-
 }
 
 .navbar-toggler{
@@ -319,4 +321,31 @@ margin-left:0;
 .feature-card p{
     color:#555;
     line-height:28px;
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.earth-icon {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 0.8em;
+    margin-left: 8px;
+    white-space: nowrap;
+}
+
+.hero h1 {
+    white-space: nowrap;
 }

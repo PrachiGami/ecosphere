@@ -1,13 +1,14 @@
 import "./App.css";
 import Footer from "./components/Footer";
 
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link, NavLink } from "react-router-dom";
 import Weather from "./components/Weather";
 import Weather2 from "./components/Weather2";
 import Pollution from "./components/Pollution";
 import News from "./components/News";
 import About from "./components/About";
 import Contact from "./components/Contact";
+import logo from "./images/Ecosphere logo.jpeg";
 
 function Home() {
   return (
@@ -20,46 +21,51 @@ function Home() {
         <div className="container">
 
           <Link className="navbar-brand" to="/">
-            🌍 EcoSphere
+            <img
+            src={logo}
+            alt="Ecosphere Logo"
+            className="logo"
+            />
+            Ecosphere
           </Link>
 
           <ul className="navbar-nav ms-auto">
 
             <li>
-              <Link className="nav-link active" to="/">
+              <NavLink className="nav-link" to="/" end>
                 Home
-              </Link>
+              </NavLink>
             </li>
 
             <li>
-              <Link className="nav-link" to="/weather">
+              <NavLink className="nav-link" to="/weather">
                 Weather
-              </Link>
+              </NavLink>
             </li>
 
             <li>
-              <Link className="nav-link" to="/pollution">
+              <NavLink className="nav-link" to="/pollution">
                 Pollution
-              </Link>
+              </NavLink>
             </li>
 
             <li>
-              <a className="nav-link" href="#">
-                Climate News
-              </a>
-            </li>
+  <NavLink className="nav-link" to="/climate">
+    Climate News
+  </NavLink>
+</li>
 
-            <li>
-              <a className="nav-link" href="#">
-                About
-              </a>
-            </li>
+<li>
+  <NavLink className="nav-link" to="/about">
+    About
+  </NavLink>
+</li>
 
-            <li>
-              <a className="nav-link" href="#">
-                Contact
-              </a>
-            </li>
+<li>
+  <NavLink className="nav-link" to="/contact">
+    Contact
+  </NavLink>
+</li>
 
           </ul>
 
@@ -75,7 +81,7 @@ function Home() {
 
           <div className="left">
 
-            <h1>Protect Our Planet 🌍</h1>
+            <h1>Protect Our Planet<span className="earth-icon">🌍</span></h1>
 
             <p>
               Live Weather • Air Pollution • Climate News

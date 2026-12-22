@@ -99,9 +99,8 @@ if (!geoData.results) {
   };
 
   if (loading) {
-
-    ;
-  }
+  return <h2>Loading weather...</h2>;
+}
 
   return (
   <>

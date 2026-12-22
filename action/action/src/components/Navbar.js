@@ -1,5 +1,6 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
+import logo from "../images/Ecosphere logo.jpeg";
 
 function Navbar() {
   return (
@@ -8,8 +9,13 @@ function Navbar() {
       <div className="container">
 
       <Link className="navbar-brand" to="/">
-          🌿 EcoSphere
-           </Link>
+  <img
+    src={logo}
+    alt="EcoSphere Logo"
+    className="logo"
+  />
+  Ecosphere
+</Link>
 
         <button
           className="navbar-toggler"
@@ -25,39 +31,39 @@ function Navbar() {
           <ul className="navbar-nav ms-auto">
 
             <li className="nav-item">
-              <Link className="nav-link active" to="/">
+              <NavLink className="nav-link" to="/" end>
                 Home
-            </Link>
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" to="/weather">
-               Weather
-             </Link>
+              <NavLink className="nav-link" to="/weather">
+                Weather
+              </NavLink>
             </li>
 
             <li className="nav-item">
-            <Link className="nav-link" to="/pollution">
-              Pollution
-              </Link>
+              <NavLink className="nav-link" to="/pollution">
+                Pollution
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" to="/climate">
-               Climate News
-                </Link>
-                </li>
-
-            <li className="nav-item">
-              <Link className="nav-link" to="/about">
-               About
-                </Link>
+              <NavLink className="nav-link" to="/climate">
+                Climate News
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link contact-btn" to="/contact">
-               Contact
-                </Link>
+              <NavLink className="nav-link" to="/about">
+                About
+              </NavLink>
+            </li>
+
+            <li className="nav-item">
+              <NavLink className="nav-link contact-btn" to="/contact">
+                Contact
+              </NavLink>
             </li>
 
           </ul>

@@ -102,31 +102,14 @@ Read More
 
 ))
 
-
 }
-
-
 </div>
-
-
-
 </div>
-
-
 </div>
-
-
 </div>
-
-
 <Footer/>
-
-
 </>
-
 )
-
-
 }
 
 
